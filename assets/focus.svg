@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+  <rect width="1200" height="180" rx="18" fill="#fff8d8"/>
+  <text x="54" y="54" fill="#27133f" font-family="Arial, sans-serif" font-size="24" font-weight="800">CURRENTLY FOCUSED ON</text>
+  <g fill="#66577a" font-family="Arial, sans-serif" font-size="20" font-weight="600">
+    <text x="54" y="96">Building projects that solve real problems</text>
+    <text x="54" y="126">Learning through hands-on experimentation</text>
+    <text x="650" y="96">Improving code quality and developer experience</text>
+    <text x="650" y="126">Sharing progress one commit at a time</text>
+  </g>
+  <circle cx="1128" cy="38" r="10" fill="#ff75b5"/>
+  <circle cx="1158" cy="38" r="10" fill="#66e4df"/>
+  <circle cx="1188" cy="38" r="10" fill="#ffe84a"/>
+</svg>

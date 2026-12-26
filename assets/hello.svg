@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+  <rect width="1200" height="180" rx="20" fill="#f7f2ff"/>
+  <circle cx="90" cy="90" r="38" fill="#c9a7ff"/>
+  <text x="90" y="104" fill="#27133f" font-family="Arial, sans-serif" font-size="52" font-weight="800" text-anchor="middle">Hi</text>
+  <text x="160" y="86" fill="#27133f" font-family="Arial, sans-serif" font-size="38" font-weight="800">Hey, I'm Frederick.</text>
+  <text x="160" y="130" fill="#66577a" font-family="Arial, sans-serif" font-size="25" font-weight="600">Developer · Builder · Lifelong learner</text>
+</svg>

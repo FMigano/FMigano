@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" fill="none">
+  <g font-family="Arial, sans-serif">
+    <rect x="0" y="0" width="282" height="250" rx="18" fill="#f7f2ff"/>
+    <rect x="306" y="0" width="282" height="250" rx="18" fill="#eefafa"/>
+    <rect x="612" y="0" width="282" height="250" rx="18" fill="#fff8d8"/>
+    <rect x="918" y="0" width="282" height="250" rx="18" fill="#fff0f7"/>
+    <g fill="#27133f" font-size="25" font-weight="800">
+      <text x="36" y="56">Projects</text><text x="342" y="56">Learning</text><text x="648" y="56">Experiments</text><text x="954" y="56">Growth</text>
+    </g>
+    <g fill="#66577a" font-size="18" font-weight="600">
+      <text x="36" y="104">Practical builds,</text><text x="36" y="132">creative experiments,</text><text x="36" y="160">and ideas in progress.</text>
+      <text x="342" y="104">Notes, challenges,</text><text x="342" y="132">discoveries, and</text><text x="342" y="160">new technologies.</text>
+      <text x="648" y="104">Small prototypes to</text><text x="648" y="132">test concepts and</text><text x="648" y="160">sharpen skills.</text>
+      <text x="954" y="104">An evolving record of</text><text x="954" y="132">consistency, curiosity,</text><text x="954" y="160">and improvement.</text>
+    </g>
+  </g>
+</svg>
