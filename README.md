@@ -58,6 +58,5 @@ Whether you're here to explore a project, compare notes, or simply say hello, th
 
 <a href="https://github.com/FMigano"><img src="https://img.shields.io/badge/Visit_my_GitHub-27133f?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" /></a>
 
-<img src="assets/footer.svg" width="100%" alt="Made with curiosity, persistence, and a little bit of ✨" />
 
 </div>
