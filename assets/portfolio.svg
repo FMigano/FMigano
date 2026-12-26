@@ -7,5 +7,4 @@
   <rect width="600" height="140" rx="24" fill="url(#bg)" stroke="#c9a7ff" stroke-width="3"/>
   <circle cx="540" cy="28" r="58" fill="#66e4df" opacity=".10"/>
   <text x="300" y="84" fill="#ffffff" font-family="Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="1" text-anchor="middle">Visit my portfolio</text>
-  <path d="M414 70h58m-16-16 16 16-16 16" fill="none" stroke="#ffe84a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
