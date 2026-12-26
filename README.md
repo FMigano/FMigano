@@ -38,7 +38,7 @@ I care about writing code that is **clear**, **maintainable**, and **pleasant to
   <img src="https://img.shields.io/badge/Claude-c9a7ff?style=for-the-badge&logo=anthropic&logoColor=27133f" alt="Claude" />
   <img src="https://img.shields.io/badge/GitHub%20Copilot-66e4df?style=for-the-badge&logo=githubcopilot&logoColor=27133f" alt="GitHub Copilot" />
   <img src="https://img.shields.io/badge/ChatGPT-d5f466?style=for-the-badge&logo=openai&logoColor=27133f" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Gemini-ffe84a?style=for-the-badge&logo=googlegemini&logoColor=27133f" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Gemini-ffe84a?style=for-the-badge&logo=googlegoogle&logoColor=27133f" alt="Gemini" />
   <img src="https://img.shields.io/badge/Cursor-ff75b5?style=for-the-badge" alt="Cursor" />
 </p>
 
@@ -56,7 +56,7 @@ Whether you're here to explore a project, compare notes, or simply say hello, th
 
 <div align="center">
 
-<a href="https://miganofreddevfolio.netlify.app/"><img src="assets/Designer1.png" width="200" alt="Visit my portfolio" /></a>
+<a href="https://miganofreddevfolio.netlify.app/"><img src="assets/portfolio.svg" width="200" alt="Visit my portfolio" /></a>
 
 
 </div>
