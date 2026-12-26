@@ -56,7 +56,6 @@ Whether you're here to explore a project, compare notes, or simply say hello, th
 
 <div align="center">
 
-<a href="https://miganofreddevfolio.netlify.app/"><img src="assets/portfolio.svg" width="200" alt="Visit my portfolio" /></a>
-
+<a href="https://miganofreddevfolio.netlify.app/"><img src="https://img.shields.io/badge/Visit-My%20Portfolio-c9a7ff?style=for-the-badge&logo=netlify&labelColor=27133f&logoColor=white" alt="Visit my portfolio" /></a>
 
 </div>
