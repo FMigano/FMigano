@@ -56,7 +56,7 @@ Whether you're here to explore a project, compare notes, or simply say hello, th
 
 <div align="center">
 
-<a href="https://miganofreddevfolio.netlify.app/"><"Visit my Portfolio" /></a>
+<a href="https://miganofreddevfolio.netlify.app/"><img src="assets/Designer1.png" width="200" alt="Visit my portfolio" /></a>
 
 
 </div>
