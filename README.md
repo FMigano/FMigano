@@ -1,89 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:DB2777&height=220&section=header&text=Frederick%20Allen%20Migano&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Code%20%7C%20Curiosity%20%7C%20Continuous%20Growth&descAlignY=58&descSize=17" alt="Profile header" />
-
-# 👋 Hey, I'm Frederick
-
-### Developer • Builder • Lifelong learner
-
-<p>
-  <a href="https://github.com/FMigano?tab=followers"><img src="https://img.shields.io/github/followers/FMigano?style=for-the-badge&logo=github&label=Followers&color=7C3AED&labelColor=111827" alt="Followers" /></a>
-  <a href="https://github.com/FMigano?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-F59E0B?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Explore repositories" /></a>
-  <a href="https://github.com/FMigano?tab=stars"><img src="https://img.shields.io/github/stars/FMigano?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=Stars&color=EC4899&labelColor=111827" alt="Stars" /></a>
-</p>
+<img src="assets/header.svg" width="100%" alt="Frederick Allen Migano. Code, Curiosity, Continuous Growth" />
 
 </div>
 
-## ✦ About me
+<img src="assets/hello.svg" width="100%" alt="Hey, I'm Frederick. Developer, Builder, Lifelong learner" />
+
+<p align="center">
+  <a href="https://github.com/FMigano?tab=followers"><img src="https://img.shields.io/github/followers/FMigano?style=for-the-badge&logo=github&labelColor=27133f&label=Followers&color=c9a7ff" alt="Followers" /></a>
+  <a href="https://github.com/FMigano?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-ffe84a?style=for-the-badge&logo=github&labelColor=27133f&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/FMigano?tab=stars"><img src="https://img.shields.io/github/stars/FMigano?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&labelColor=27133f&label=Stars&color=ff75b5" alt="Stars" /></a>
+</p>
+
+<img src="assets/about.svg" width="100%" alt="About me" />
 
 I'm a curious developer who enjoys turning ideas into useful, thoughtful, and well-structured software. My GitHub is a workspace for experiments, projects, learning notes, and the occasional late-night refactor.
 
 I care about writing code that is **clear**, **maintainable**, and **pleasant to use**—while staying open to better tools, new perspectives, and the lessons that come from building in public.
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  Currently focused on                                        │
-│  ├─ Building projects that solve real problems               │
-│  ├─ Learning through hands-on experimentation                │
-│  ├─ Improving code quality, design, and developer experience │
-│  └─ Sharing progress one commit at a time                    │
-└──────────────────────────────────────────────────────────────┘
-```
+<img src="assets/focus.svg" width="100%" alt="Currently focused on: building projects that solve real problems; learning through hands-on experimentation; improving code quality, design, and developer experience; sharing progress one commit at a time" />
 
-## 🧭 What you’ll find here
+<img src="assets/find.svg" width="100%" alt="What you'll find here" />
 
-| Area | What it means |
-| --- | --- |
-| 🛠️ **Projects** | Practical builds, creative experiments, and ideas in progress |
-| 📚 **Learning** | Notes, challenges, discoveries, and new technologies |
-| 🧪 **Experiments** | Small prototypes used to test concepts and sharpen skills |
-| 🌱 **Growth** | An evolving record of consistency, curiosity, and improvement |
+<img src="assets/areas.svg" width="100%" alt="Projects: practical builds, creative experiments, and ideas in progress. Learning: notes, challenges, discoveries, and new technologies. Experiments: small prototypes used to test concepts and sharpen skills. Growth: an evolving record of consistency, curiosity, and improvement" />
 
-## ⚡ Tech & tools
+<img src="assets/tech.svg" width="100%" alt="Tech and tools" />
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=git,github,html,css,js,ts,python,react,nodejs,vscode,flutter,firebase,mysql,supabase&perline=10" alt="Technology icons" />
 
-<br />
-<br />
+<br /><br />
 
 <strong>AI tools</strong>
 
 <p>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlebard&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Claude-c9a7ff?style=for-the-badge&logo=anthropic&logoColor=27133f" alt="Claude" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-66e4df?style=for-the-badge&logo=githubcopilot&logoColor=27133f" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/ChatGPT-d5f466?style=for-the-badge&logo=openai&logoColor=27133f" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-ffe84a?style=for-the-badge&logo=googlegemini&logoColor=27133f" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Cursor-ff75b5?style=for-the-badge" alt="Cursor" />
 </p>
 
 <sub>Always learning, always experimenting, always improving.</sub>
 
 </div>
 
-## 🌟 A few principles I like
+<img src="assets/principles.svg" width="100%" alt="A few principles I like" />
 
-- **Make it useful.** Good software should make something clearer, faster, or more enjoyable.
-- **Keep learning.** Every project is an opportunity to understand something better.
-- **Prefer clarity.** Simple, readable solutions are easier to trust and maintain.
-- **Build consistently.** Small improvements compound into meaningful progress.
+<img src="assets/values.svg" width="100%" alt="Make it useful: good software should make something clearer, faster, or more enjoyable. Keep learning: every project is an opportunity to understand something better. Prefer clarity: simple, readable solutions are easier to trust and maintain. Build consistently: small improvements compound into meaningful progress" />
 
-## 🤝 Let’s connect through code
+<img src="assets/connect.svg" width="100%" alt="Let's connect through code" />
 
 Whether you’re here to explore a project, compare notes, or simply say hello, thanks for stopping by. If you find something interesting, feel free to explore the repositories, leave a star, or start a conversation.
 
 <div align="center">
 
-<a href="https://github.com/FMigano">
-  <img src="https://img.shields.io/badge/Visit_my_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" />
-</a>
+<a href="https://github.com/FMigano"><img src="https://img.shields.io/badge/Visit_my_GitHub-27133f?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" /></a>
 
-<br />
-<br />
-
-<sub>Made with curiosity, persistence, and a little bit of ✨</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,50:7C3AED,100:4F46E5&height=110&section=footer" alt="Profile footer" />
+<img src="assets/footer.svg" width="100%" alt="Made with curiosity, persistence, and a little bit of ✨" />
 
 </div>
